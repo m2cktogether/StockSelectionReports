@@ -1,0 +1,40 @@
+{
+  "FILE_PROCESSING": {
+    "supported_extensions": [".xlsx", ".xls"],
+    "max_file_size_mb": 100,
+    "encoding": "utf-8",
+    "skip_empty_files": true
+  },
+  "ANALYSIS": {
+    "enable_performance_analysis": true,
+    "enable_trend_analysis": true,
+    "enable_comparison": true,
+    "date_format": "%Y%m%d",
+    "min_data_points": 3
+  },
+  "OUTPUT": {
+    "generate_excel_summary": true,
+    "generate_csv_export": true,
+    "generate_charts": true,
+    "output_directory": "output",
+    "timestamp_format": "%Y%m%d_%H%M%S"
+  },
+  "CHARTS": {
+    "figure_size": [12, 8],
+    "dpi": 300,
+    "style": "seaborn-v0_8",
+    "save_format": "png",
+    "enable_interactive": false
+  },
+  "LOGGING": {
+    "level": "INFO",
+    "log_file": "logs/stock_reports.log",
+    "max_log_size_mb": 10,
+    "backup_count": 5
+  },
+  "UI": {
+    "window_title": "Stock Selection Reports Handler",
+    "window_size": [800, 600],
+    "theme": "default"
+  }
+}
