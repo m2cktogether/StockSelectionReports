@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/user/Kiwoom_test/stock_selection/**)",
+      "Bash(python:*)",
+      "Bash(dir:*)",
+      "Bash(pip install:*)",
+      "Read(//c/Users/user/Kiwoom_test/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
